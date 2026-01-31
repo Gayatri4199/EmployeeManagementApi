@@ -1,0 +1,13 @@
+/* Reset defaults */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+}
+
+/* Optional global font */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f9fc;
+}
